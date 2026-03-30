@@ -78,4 +78,4 @@ Easy
 
 ## Troubleshooting
 
-- A .txt file must be selected on program start. In order to close the program you can: select any file, right-click close from the taskbar, or kill the process from the Task Manager.
+A .txt file must be selected on program start. In order to close the program you can: select any file, right-click close from the taskbar, or kill the process from the Task Manager.
