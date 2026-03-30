@@ -1,0 +1,14 @@
+Capital of France?
+Paris
+Hard
+;
+
+2+2?
+4
+Easy
+;
+
+Largest planet?
+Jupiter
+Medium
+;
